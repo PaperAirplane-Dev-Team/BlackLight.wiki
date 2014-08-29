@@ -1,1 +1,1 @@
-Welcome to the BlackLight wiki!
+欢迎来到BlackLight项目的开发人员Wiki.
