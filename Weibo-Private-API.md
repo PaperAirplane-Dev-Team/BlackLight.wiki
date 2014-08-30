@@ -107,7 +107,7 @@ Response Example:
 		"verified_trade": "",
 		"verified_type": -1,
 		"weihao": ""
-	}/** Dismissed 9 more **/]
+	}/** Ignored 9 more **/]
 }
 ```
 
@@ -291,9 +291,139 @@ Response Example:
 		},
 		"darwin_tags": [],
 		"category": 31
-	} /* Dismissed 19 more */ ],
+	} /* Ignored 19 more */ ],
 	"total_number": 4146461936
 }
 ```
 
+- ```GET /2/direct_messages/public/messages.json```   
+Direct messages from unfollowed users.
+
+|param | type | description|
+|------|-------|-----------|
+|access_token|string|  N/A|
+|count | int |  N/A|
+
+Response Example:
+```javascript
+{
+	"direct_messages": [{
+		"id": 3747430929726788,
+		"idstr": "3747430929726788",
+		"created_at": "Mon Aug 25 12:23:40 +0800 2014",
+		"text": "你qq多少？帮我看看吧",
+		"sys_type": 0,
+		"sender_id": 2020462053,
+		"recipient_id": 2121014783,
+		"sender_screen_name": "极风之客",
+		"recipient_screen_name": "一抔学渣",
+		"sender": {
+			"id": 2020462053,
+			"idstr": "2020462053",
+			"class": 1,
+			"screen_name": "极风之客",
+			"name": "极风之客",
+			"province": "37",
+			"city": "3",
+			"location": "",
+			"description": "极客。互联网创业，正在由技术向管理转型。 ubuntu使用者，android 开发者，Internet探索者，IT爱好者。",
+			"url": "http://www.ckrn.net",
+			"profile_image_url": "http://tp2.sinaimg.cn/2020462053/50/5663506072/1",
+			"cover_image_phone": "http://ww1.sinaimg.cn/crop.0.0.640.640/7c85468fjw1e8yqchu1r6j20hs0hs40q.jpg",
+			"profile_url": "ckuer",
+			"domain": "ckuer",
+			"weihao": "",
+			"gender": "m",
+			"followers_count": 478,
+			"friends_count": 1358,
+			"statuses_count": 3060,
+			"favourites_count": 196,
+			"created_at": "Mon Apr 18 22:10:19 +0800 2011",
+			"following": false,
+			"allow_all_act_msg": false,
+			"geo_enabled": true,
+			"verified": true,
+			"verified_type": 0,
+			"remark": "",
+			"ptype": 0,
+			"allow_all_comment": false,
+			"avatar_large": "http://tp2.sinaimg.cn/2020462053/180/5663506072/1",
+			"avatar_hd": "http://tp2.sinaimg.cn/2020462053/180/5663506072/1",
+			"verified_reason": "淄博极风万佳网络文化有限公司 网吧老板",
+			"verified_trade": "",
+			"verified_reason_url": "",
+			"verified_source": "",
+			"verified_source_url": "",
+			"follow_me": false,
+			"online_status": 0,
+			"bi_followers_count": 137,
+			"lang": "zh-cn",
+			"star": 0,
+			"mbtype": 2,
+			"mbrank": 1,
+			"block_word": 0,
+			"block_app": 0,
+			"ability_tags": "内容资讯,电子商务,社交媒体,互联网营销,互联网技术,运营商,开发者,游戏应用"
+		},
+		"recipient": {
+			"id": 2121014783,
+			"idstr": "2121014783",
+			"class": 1,
+			"screen_name": "一抔学渣",
+			"name": "一抔学渣",
+			"province": "15",
+			"city": "2",
+			"location": "",
+			"description": "爱Coding 爱M记 最爱Bing. 傲娇腹黑技术宅，软萌高冷小清新。",
+			"url": "http://xavieryao.github.io/",
+			"profile_image_url": "http://tp4.sinaimg.cn/2121014783/50/5699613280/1",
+			"profile_url": "xavieryao",
+			"domain": "xavieryao",
+			"weihao": "",
+			"gender": "m",
+			"followers_count": 1929,
+			"friends_count": 243,
+			"statuses_count": 9126,
+			"favourites_count": 43,
+			"created_at": "Thu May 05 23:01:30 +0800 2011",
+			"following": false,
+			"allow_all_act_msg": false,
+			"geo_enabled": true,
+			"verified": false,
+			"verified_type": 220,
+			"remark": "",
+			"ptype": 0,
+			"allow_all_comment": true,
+			"avatar_large": "http://tp4.sinaimg.cn/2121014783/180/5699613280/1",
+			"avatar_hd": "http://ww3.sinaimg.cn/crop.0.0.639.639.1024/7e6c1dffjw8ei3aucsyf8j20hs0hr3yw.jpg",
+			"verified_reason": "",
+			"verified_trade": "",
+			"verified_reason_url": "",
+			"verified_source": "",
+			"verified_source_url": "",
+			"follow_me": false,
+			"online_status": 0,
+			"bi_followers_count": 165,
+			"lang": "zh-cn",
+			"star": 0,
+			"mbtype": 2,
+			"mbrank": 2,
+			"block_word": 0,
+			"block_app": 0
+		},
+		"mid": "3747430929726788",
+		"isLargeDm": false,
+		"source": "<a href=\"http://app.weibo.com/t/feed/69yt1V\" rel=\"nofollow\">微博 weibo.com</a>",
+		"status_id": 0,
+		"geo": null,
+		"dm_type": 1,
+		"media_type": 0,
+		"ip": 1875705606,
+		"matchKeyword": false,
+		"topublic": false,
+		"pushToMPS": false,
+		"oriImageId": 0
+	}, /* Ignored 29 more */],
+   "total_number": 45
+```
 Dumped and Combined by Xavier Yao
