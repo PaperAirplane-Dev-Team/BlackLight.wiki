@@ -5,6 +5,7 @@ Pull Request要求:
 1. 必须基于你提交时 __最新__ 的 __master__ 分支代码
 2. 必须在你自己的fork里为每个Pull Request __单独__ 创建一个新分支
 3. Pull Request有变更时请直接更新单独创建的分支，不要重复提交PR。如无变更原则上不要更新创建的新分支。
+4. 原则上代码应遵循 [Coding Style](https://github.com/PaperAirplane-Dev-Team/BlackLight/wiki/Coding-Style)
 
 Commit格式:
 
