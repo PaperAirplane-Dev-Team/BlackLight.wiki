@@ -426,4 +426,22 @@ Response Example:
 	}, /* Ignored 29 more */],
    "total_number": 45
 ```
+
+- ```POST /2/statuses/upload_pic.json```
+
+|param | type | description|
+|------|-------|-----------|
+|access_token|string|  N/A|
+|pic | binary |  N/A|
+
+Example Response:
+```javascript
+{
+	"pic_id": "7e6c1dffjw1ekmswlfw0pj21jk15on2u",
+	"thumbnail_pic": "http://ww2.sinaimg.cn/thumbnail/7e6c1dffjw1ekmswlfw0pj21jk15on2u.jpg",
+	"bmiddle_pic": "http://ww2.sinaimg.cn/bmiddle/7e6c1dffjw1ekmswlfw0pj21jk15on2u.jpg",
+	"original_pic": "http://ww2.sinaimg.cn/large/7e6c1dffjw1ekmswlfw0pj21jk15on2u.jpg"
+}
+```
+
 Dumped and Combined by Xavier Yao
