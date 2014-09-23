@@ -444,4 +444,13 @@ Example Response:
 }
 ```
 
+- ```POST /2/account/profile/basic_update.json```
+
+|param | type | description|
+|------|-------|-----------|
+|access_token|string|  N/A|
+|description | string |  N/A|
+|gender| enum | m/f|
+|screen_name | string | N/A|
+|url|string|N/A|
 Dumped and Combined by Xavier Yao
