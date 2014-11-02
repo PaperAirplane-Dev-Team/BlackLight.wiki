@@ -453,4 +453,17 @@ Example Response:
 |gender| enum | m/f|
 |screen_name | string | N/A|
 |url|string|N/A|
+
+- ```GET 2/statuses/bilateral_timeline.json```   
+Bilateral follower timeline
+
+|param | type | description|
+|------|-------|-----------|
+|access_token|string|  N/A|
+|baseup | int |  N/A|
+|count | int | N/A|
+|since_id|int|N/A|
+|trim_user|int|N/A|
+|page|int|N/A|
+
 Dumped and Combined by Xavier Yao
